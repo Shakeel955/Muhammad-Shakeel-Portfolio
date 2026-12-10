@@ -1,0 +1,17 @@
+# Secrets (none are used today — keep it that way)
+.env
+.env.*
+
+# Vercel local project link
+.vercel/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Original high-res project images — the site uses the optimised *-cover.webp files
+assets/images/projects/bookme.png
+assets/images/projects/cartsy.png
+assets/images/projects/File-converter.png
