@@ -1073,6 +1073,7 @@
       if (progress) progress.style.transform = "scaleX(" + (max > 0 ? Math.min(1, scrollTop / max) : 0) + ")";
       if (header) header.classList.toggle("scrolled", scrollTop > 20);
       if (backToTop) backToTop.classList.toggle("show", scrollTop > 500);
+      document.documentElement.classList.toggle("past-hero", scrollTop > 500);
       updateActiveNav();
       updateTimelines();
       ticking = false;
